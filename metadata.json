@@ -1,0 +1,6 @@
+{
+  "name": "NurseHub",
+  "description": "Academic portal and installable PWA for the College of Nursing, University of Kirkuk, Iraq. Includes stage and group-isolated PDF lectures, weekly timetables, summaries, MCQ quizzes, real-time stage chat, private admin chat, and role-based administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
